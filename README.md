@@ -64,7 +64,7 @@ Navegue até o diretório do script.
 
 Execute:
 
-python seu_script.py
+python organizador.py
 
 
 Certifique-se de que o Outlook esteja fechado ou aberto — ambos funcionam.
